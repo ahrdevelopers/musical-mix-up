@@ -1,0 +1,84 @@
+<!-- 1742889507076 -->
+<!DOCTYPE HTML>
+<html>
+<head>
+    <title>Musical Mixup | Math Playground</title>
+    <meta charset="UTF-8"/>
+    <meta name="description" content=""/>
+    <meta name="keywords" content=""/>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0"/>
+    <meta name="apple-mobile-web-app-capable" content="yes"/>
+    <style>
+        body {
+            background: #000000;
+            overflow: hidden;
+            margin: 0 auto;
+            padding: 0;
+            font-family: "Grilcb";
+        }
+
+        canvas {
+            padding: 0;
+            margin: auto;
+            display: block;
+        | position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+        }
+
+        @font-face {
+            font-family: "Grilcb";
+            src: url('fonts/29C4F4_0_0.eot?') format('eot'), url('fonts/29C4F4_0_0.woff') format('woff'), url('fonts/29C4F4_0_0.ttf') format('truetype');
+        }
+
+        #warning-message {
+            display: none;
+        }
+
+        @media only screen and (orientation: portrait) {
+            #wrapper {
+                display: none;
+            }
+
+            #warning-message {
+                display: block;
+            }
+        }
+
+        @media only screen and (orientation: landscape) {
+            #warning-message {
+                display: none;
+            }
+        }
+
+    </style>
+</head>
+<body style= "margin: 0px; padding: 0px; overflow: hidden;">
+
+<script type="da0dd59919e2ca6fc302f549-text/javascript">
+	document.addEventListener('touchmove', function(e) {
+    e.preventDefault();
+	}, { passive: false });
+</script>
+
+<div id="wrapper">
+    <div id="canvasHold">
+        <canvas id="bgcanvas" style="z-index:0;position:absolute;left:0px;top:0px;" width="1024px"
+                height="768px"></canvas>
+        <canvas id="numberpad" style="z-index:1;position:absolute;left:0px;top:0px;" width="1024px"
+                height="768px"></canvas>
+    </div>
+</div>
+<div id="warning-message">
+    <canvas id="portrait" style="z-index:0;position:absolute;left:0px;top:0px;" width="768px" height="1024px"></canvas>
+</div>
+
+<script type="da0dd59919e2ca6fc302f549-text/javascript" src="../create_js/jquery-3.5.1.min.js"></script>
+
+<script src="../create_js/createjs-2015.11.26.min.js" type="da0dd59919e2ca6fc302f549-text/javascript"></script>
+<script src="puzzle.min.js" type="da0dd59919e2ca6fc302f549-text/javascript"></script>
+<script src="./patch/cloudflare/rocket-loader.min.js?/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="da0dd59919e2ca6fc302f549-|49" defer></script></body>
+</html>
